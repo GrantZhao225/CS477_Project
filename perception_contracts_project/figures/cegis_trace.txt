@@ -1,0 +1,30 @@
+PC holds when ANY of these is true:
+  (1) n_relmiss <= 0
+  (2) n_relmiss > 0 AND n_phantom <= 0 AND relmiss_E <= 0 AND relphantom_E <= 0 AND ex <= 3
+  (3) n_relmiss > 0 AND n_phantom <= 0 AND relmiss_E <= 0 AND relphantom_E <= 0 AND ex > 3 AND dy > 0
+  (4) n_relmiss > 0 AND n_phantom <= 0 AND relmiss_E <= 0 AND relphantom_E > 0 AND relphantom_N > 0
+  (5) n_relmiss > 0 AND n_phantom > 0 AND n_phantom <= 1 AND relmiss_E <= 0 AND relphantom_E <= 0 AND relmiss_S <= 0 AND m24 <= 0 AND y <= 2
+  (6) n_relmiss > 0 AND n_phantom > 0 AND n_phantom <= 1 AND relmiss_E <= 0 AND relphantom_E <= 0 AND relmiss_S > 0 AND ex <= 2 AND dx <= 0 AND m32 > 0 AND dx > -2
+  (7) n_relmiss > 0 AND n_phantom > 0 AND n_phantom <= 1 AND relmiss_E <= 0 AND relphantom_E <= 0 AND relmiss_S > 0 AND ex <= 2 AND dx > 0
+  (8) n_relmiss > 0 AND n_phantom > 0 AND n_phantom > 1 AND pos_err <= 0 AND n_phantom <= 2 AND ex > 1 AND y > 1 AND relphantom_S <= 0
+{'round': 1, 'leaves': 2, 'cex': 20, 'n_train': 237, 'recall': 0.9664233049009686, 'unsafe_admitted': 1488}
+{'round': 2, 'leaves': 4, 'cex': 20, 'n_train': 257, 'recall': 0.9041010071803769, 'unsafe_admitted': 1557}
+{'round': 3, 'leaves': 5, 'cex': 20, 'n_train': 277, 'recall': 0.5927184232085201, 'unsafe_admitted': 243}
+{'round': 4, 'leaves': 5, 'cex': 20, 'n_train': 297, 'recall': 0.5927184232085201, 'unsafe_admitted': 243}
+{'round': 5, 'leaves': 6, 'cex': 20, 'n_train': 317, 'recall': 0.584080285287456, 'unsafe_admitted': 2675}
+{'round': 6, 'leaves': 5, 'cex': 20, 'n_train': 337, 'recall': 0.5328658859813985, 'unsafe_admitted': 71}
+{'round': 7, 'leaves': 6, 'cex': 20, 'n_train': 357, 'recall': 0.5608163462001832, 'unsafe_admitted': 416}
+{'round': 8, 'leaves': 6, 'cex': 20, 'n_train': 377, 'recall': 0.5378054069683389, 'unsafe_admitted': 61}
+{'round': 9, 'leaves': 7, 'cex': 20, 'n_train': 397, 'recall': 0.6219459303166113, 'unsafe_admitted': 5447}
+{'round': 10, 'leaves': 7, 'cex': 20, 'n_train': 417, 'recall': 0.531010553708255, 'unsafe_admitted': 289}
+{'round': 11, 'leaves': 8, 'cex': 20, 'n_train': 437, 'recall': 0.5345525516842562, 'unsafe_admitted': 20}
+{'round': 12, 'leaves': 8, 'cex': 20, 'n_train': 457, 'recall': 0.5372271215845019, 'unsafe_admitted': 29}
+{'round': 13, 'leaves': 10, 'cex': 20, 'n_train': 477, 'recall': 0.5321309816394391, 'unsafe_admitted': 1797}
+{'round': 14, 'leaves': 7, 'cex': 20, 'n_train': 497, 'recall': 0.628331164763144, 'unsafe_admitted': 88}
+{'round': 15, 'leaves': 8, 'cex': 20, 'n_train': 517, 'recall': 0.5109633270685751, 'unsafe_admitted': 64}
+{'round': 16, 'leaves': 8, 'cex': 20, 'n_train': 537, 'recall': 0.607838176473423, 'unsafe_admitted': 10}
+{'round': 17, 'leaves': 9, 'cex': 20, 'n_train': 557, 'recall': 0.5496482097248325, 'unsafe_admitted': 71}
+{'round': 18, 'leaves': 9, 'cex': 20, 'n_train': 577, 'recall': 0.5106621367644932, 'unsafe_admitted': 136}
+{'round': 19, 'leaves': 8, 'cex': 14, 'n_train': 597, 'recall': 0.5153848007324948, 'unsafe_admitted': 0}
+{'round': 20, 'leaves': 9, 'cex': 20, 'n_train': 611, 'recall': 0.5430822610958508, 'unsafe_admitted': 3}
+{'round': 21, 'leaves': 8, 'cex': 0, 'n_train': 631, 'recall': 0.5428774516890752, 'unsafe_admitted': 0}

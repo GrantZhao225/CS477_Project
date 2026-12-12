@@ -1,0 +1,5 @@
+tag,layout,n,obstacles,noise,features,seed,n_samples,verified,rounds,time,t_learn,t_verify,leaves,n_cex,n_train,conformance,safe_cov,p_unsafe,noise_unsafe_admitted
+E5,random1_12,8,12,mild,rich,0,400,False,13,966.19,0.02,966.16,8,260,641,0.94,0.9886,0.066,50
+E5,random1_5,5,5,mild,rich,0,400,True,17,67.51,0.03,67.48,6,320,572,0.9343,0.9866,0.053,0
+E5,random1_7,6,7,mild,rich,0,400,False,44,926.87,0.11,926.74,19,880,1209,0.8837,0.9396,0.0623,8
+E5,random1_9,7,9,mild,rich,0,400,False,29,919.56,0.06,919.48,14,580,949,0.916,0.9678,0.0687,44

@@ -1,0 +1,7 @@
+tag,layout,n,obstacles,noise,features,seed,n_samples,verified,rounds,time,t_learn,t_verify,leaves,n_cex,n_train,recall,unsafe_admitted,gamma_safe,domain,conformance,safe_cov,p_unsafe,noise_unsafe_admitted
+E7,random10_5,5,5,mild,rich,0,400,True,50,232.05,0.12,231.91,16,959,1215,0.5687,0,74054,94866,0.916,0.969,0.0547,0
+E7,random11_5,5,5,mild,rich,0,400,True,92,620.97,0.32,620.6,16,1757,2012,0.5764,0,68270,91606,0.8657,0.9622,0.1003,0
+E7,random12_5,5,5,mild,rich,0,400,True,60,361.92,0.16,361.72,20,1157,1409,0.5401,0,65127,88998,0.884,0.9557,0.075,0
+E7,random13_5,5,5,mild,rich,0,400,True,32,188.07,0.07,187.98,14,616,874,0.665,0,70590,94866,0.8527,0.9245,0.0777,0
+E7,random14_5,5,5,mild,rich,0,400,True,37,177.97,0.08,177.87,8,680,939,0.753,0,78384,97474,0.9133,0.9672,0.0557,0
+E7,random15_5,5,5,mild,rich,0,400,True,53,319.09,0.13,318.93,13,1006,1254,0.5596,0,68220,90628,0.923,0.9736,0.052,0

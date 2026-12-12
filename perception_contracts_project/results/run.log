@@ -1,0 +1,59 @@
+56 synthesis jobs, 0 already done
+[E1] open n=5 loc rich s0: rounds=4 t=7s leaves=2 verified=True
+[E1] open n=5 loc rich s1: rounds=5 t=8s leaves=2 verified=True
+[E1] open n=5 map rich s0: rounds=2 t=1s leaves=1 verified=True
+[E1] open n=5 map rich s1: rounds=2 t=1s leaves=1 verified=True
+[E1] open n=5 mild rich s1: rounds=9 t=30s leaves=5 verified=True
+[E1] open n=5 mild rich s0: rounds=15 t=57s leaves=5 verified=True
+[E1] open n=5 heavy rich s1: rounds=53 t=308s leaves=8 verified=True
+[E1] sparse n=5 loc rich s0: rounds=5 t=10s leaves=3 verified=True
+[E1] sparse n=5 loc rich s1: rounds=4 t=10s leaves=2 verified=True
+[E1] open n=5 heavy rich s0: rounds=49 t=366s leaves=11 verified=True
+[E1] sparse n=5 map rich s0: rounds=16 t=45s leaves=3 verified=True
+[E1] sparse n=5 map rich s1: rounds=24 t=83s leaves=4 verified=True
+[E1] sparse n=5 mild rich s0: rounds=20 t=128s leaves=8 verified=True
+[E1] sparse n=5 mild rich s1: rounds=59 t=311s leaves=12 verified=True
+46 synthesis jobs, 13 already done
+[E1] corridor n=5 loc rich s0: rounds=8 t=17s leaves=4 verified=True
+[E1] corridor n=5 loc rich s1: rounds=7 t=8s leaves=4 verified=True
+[E1] corridor n=5 map rich s0: rounds=20 t=82s leaves=6 verified=True
+[E1] corridor n=5 map rich s1: rounds=17 t=91s leaves=8 verified=True
+[E1] corridor n=5 mild rich s0: rounds=55 t=404s leaves=14 verified=True
+[E1] sparse n=5 heavy rich s0: rounds=99 t=829s leaves=30 verified=True
+[E1] corridor n=5 mild rich s1: rounds=78 t=455s leaves=11 verified=True
+[E1] dense n=5 loc rich s0: rounds=10 t=12s leaves=8 verified=True
+[E1] dense n=5 loc rich s1: rounds=8 t=11s leaves=8 verified=True
+[E1] dense n=5 map rich s0: rounds=28 t=116s leaves=13 verified=True
+[E1] corridor n=5 heavy rich s0: rounds=150 t=579s leaves=35 verified=False
+[E1] dense n=5 map rich s1: rounds=45 t=260s leaves=17 verified=True
+[E1] dense n=5 mild rich s0: rounds=72 t=270s leaves=23 verified=True
+[E1] dense n=5 mild rich s1: rounds=81 t=460s leaves=29 verified=True
+[E1] open n=5 mild raw s0: rounds=100 t=93s leaves=21 verified=False
+[E1] sparse n=5 mild raw s0: rounds=100 t=97s leaves=30 verified=False
+[E1] corridor n=5 mild raw s0: rounds=100 t=98s leaves=35 verified=False
+[E1] dense n=5 heavy rich s0: rounds=150 t=569s leaves=44 verified=False
+[E1] dense n=5 mild raw s0: rounds=100 t=93s leaves=66 verified=False
+[E5] random1_5 n=5 mild rich s0: rounds=17 t=68s leaves=6 verified=True
+[E5] random1_7 n=6 mild rich s0: rounds=44 t=927s leaves=19 verified=False
+[E5] random1_9 n=7 mild rich s0: rounds=29 t=920s leaves=14 verified=False
+[E6] sparse n=5 mild rich s0: rounds=11 t=20s leaves=2 verified=True
+[E6] sparse n=5 mild rich s0: rounds=21 t=98s leaves=5 verified=True
+[E6] sparse n=5 mild rich s0: rounds=19 t=152s leaves=13 verified=True
+[E6] sparse n=5 mild rich s0: rounds=47 t=564s leaves=22 verified=True
+[E5] random1_12 n=8 mild rich s0: rounds=13 t=966s leaves=8 verified=False
+[E7] random10_5 n=5 mild rich s0: rounds=50 t=232s leaves=16 verified=True
+[E7] random12_5 n=5 mild rich s0: rounds=60 t=362s leaves=20 verified=True
+[E7] random11_5 n=5 mild rich s0: rounds=92 t=621s leaves=16 verified=True
+[E7] random13_5 n=5 mild rich s0: rounds=32 t=188s leaves=14 verified=True
+[E7] random14_5 n=5 mild rich s0: rounds=37 t=178s leaves=8 verified=True
+[E7] random15_5 n=5 mild rich s0: rounds=53 t=319s leaves=13 verified=True
+synthesis jobs done in 5170s
+wrote results/synthesis.csv (32 rows)
+wrote results/scaling.csv (4 rows)
+wrote results/samples.csv (4 rows)
+wrote results/random_boards.csv (6 rows)
+wrote results/baselines.csv (28 rows)
+wrote results/runtime.csv (80 rows)
+wrote results/redundancy.csv (48 rows)
+wrote results/random_runtime.csv (18 rows)
+all done in 5240s
